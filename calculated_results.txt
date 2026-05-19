@@ -1,0 +1,59 @@
+NFC antenna matching calculated results
+======================================
+
+Inputs
+------
+L = 9.000000e-07 H
+Q = 10
+NFC carrier = 1.356000e+07 Hz
+Antenna self-resonance = 4.600000e+07 Hz
+Target driver resistance = 15 Ohm
+Driver voltage = 10 V peak = 7.07107 V RMS
+
+Antenna equivalent model
+------------------------
+Rs = 7.667999 Ohm
+Ca = 13.300933 pF
+Zantenna at 13.56 MHz = 9.196085 + j83.889840 Ohm
+
+Analytic matching values
+------------------------
+Cp = 30.412861 pF
+Cs = 109.966421 pF
+Zparallel = 15.000000 + j106.733402 Ohm
+Zin = 15.000000 + j0.000000 Ohm
+
+E24 preferred-value mapping
+---------------------------
+Cp_E24 = 30.000000 pF, error = -1.357520 %
+Cs_E24 = 110.000000 pF, error = 0.030535 %
+Zin_E24 at 13.56 MHz = 14.887994 + j-0.358816 Ohm
+|Zin_E24| at 13.56 MHz = 14.892318 Ohm
+
+Power validation at carrier
+---------------------------
+Analytic antenna power = 3.333333 W
+Analytic coil-loss power = 3.333333 W
+Analytic input power = 3.333333 W
+E24 antenna power = 3.356461 W
+E24 carrier power error vs analytic = 0.693834 %
+
+Q validation from half-power bandwidth
+--------------------------------------
+Analytic peak frequency = 13.527771 MHz
+Analytic f1 = 12.871800 MHz
+Analytic f2 = 14.227954 MHz
+Analytic bandwidth = 1.356154 MHz
+Analytic loaded Q = 9.975098
+
+E24 peak frequency = 13.546477 MHz
+E24 f1 = 12.888532 MHz
+E24 f2 = 14.244634 MHz
+E24 bandwidth = 1.356102 MHz
+E24 loaded Q = 9.989276
+
+E24 comparison metrics
+----------------------
+E24 peak frequency shift = 18.705966 kHz
+E24 peak power error = 0.560370 %
+E24 carrier power error = 0.693834 %
