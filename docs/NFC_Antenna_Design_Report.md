@@ -360,13 +360,13 @@ The real and imaginary parts of the matched input impedance show the matching co
 At the NFC carrier:
 
 $$
-\operatorname{Re}\{Z_{in}\} \approx 15\,\Omega
+\mathrm{Re}\{Z_{in}\} \approx 15\,\Omega
 $$
 
 and:
 
 $$
-\operatorname{Im}\{Z_{in}\} \approx 0\,\Omega
+\mathrm{Im}\{Z_{in}\} \approx 0\,\Omega
 $$
 
 This verifies the complex-impedance matching target, not just the magnitude.
